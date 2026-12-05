@@ -1,5 +1,5 @@
-/* Lamplit site. Palette: the brand's (blendfiles/media/store_art/src/SOURCE.txt): walnut, cream, brass, glow.
-   Type: Young Serif for headings (the game's wordmark face), Source Sans 3 for text (the studio's face, 600 for "Lamplit"). */
+/* Lamplit site. The default palette is the studio's: walnut, cream, brass, glow.
+   Source Sans 3 is the studio's face (600 for "Lamplit"); each game's theme class sets its colors and its display face. */
 :root {
   --bg: #1e140d;
   --panel: #2a1c12;
@@ -9,7 +9,7 @@
   --glow: #ffc46e;
   --line: rgba(226, 190, 118, 0.2);
   --radius: 12px;
-  --serif: "Young Serif", Georgia, "Times New Roman", serif;
+  --display: "Young Serif", Georgia, "Times New Roman", serif;
   --sans: "Source Sans 3", "Segoe UI", system-ui, -apple-system, sans-serif;
   color-scheme: dark;
 }
@@ -18,7 +18,7 @@ html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--bg); color: var(--text); font: 400 18px/1.65 var(--sans); }
 main { max-width: 800px; margin: 0 auto; padding: 16px 16px 64px; }
 
-h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.2; text-wrap: balance; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.2; text-wrap: balance; }
 h1 { font-size: 2.4rem; margin: 0 0 8px; letter-spacing: 0.005em; }
 h2 { font-size: 1.6rem; margin: 48px 0 12px; color: var(--accent); }
 h3 { font-size: 1.15rem; margin: 32px 0 8px; color: var(--accent); }
@@ -62,14 +62,14 @@ dl { display: grid; grid-template-columns: max-content 1fr; gap: 8px 24px; margi
 dt { color: var(--muted); font-weight: 600; }
 dd { margin: 0; }
 
-/* Main page. */
+/* Game pages. */
 .hero-img { width: 100%; border-radius: var(--radius); box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5); }
-.home-head { text-align: center; padding: 32px 0 8px; }
-.home-head .stores { justify-content: center; }
-.home .lead { margin: 32px 0 0; padding-top: 28px; border-top: 1px solid var(--line); }
-.home video { width: 100%; border-radius: var(--radius); border: 1px solid var(--line); background: #000; }
+.game-head { text-align: center; padding: 32px 0 8px; }
+.game-head .stores { justify-content: center; }
+.game-page .lead { margin: 32px 0 0; padding-top: 28px; border-top: 1px solid var(--line); }
+.game-page video { width: 100%; border-radius: var(--radius); border: 1px solid var(--line); background: #000; }
 .eyebrow { font-weight: 600; text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.85rem; color: var(--accent); margin: 0 0 10px; }
-.home section > h2 { margin-top: 56px; }
+.game-page section > h2 { margin-top: 56px; }
 .media { margin: 8px 0 18px; }
 .media img, .media video { width: 100%; border-radius: var(--radius); border: 1px solid var(--line); background: var(--panel); }
 .media-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
@@ -109,6 +109,48 @@ section { scroll-margin-top: 16px; }
 .callout p { margin: 0; }
 .callout .stores { margin-top: 16px; }
 
+/* Game themes: usable on a whole page or on one card. */
+.theme-desk { --display: "Young Serif", Georgia, "Times New Roman", serif; }
+.theme-parts {
+  --bg: #14171c;
+  --panel: #1b1f27;
+  --text: #eee9e1;
+  --muted: #9ea6b3;
+  --accent: #f2c230;
+  --glow: #f7d35e;
+  --line: rgba(158, 166, 179, 0.28);
+  --display: "Russo One", "Segoe UI", system-ui, sans-serif;
+}
+
+/* Studio home. */
+.company main { max-width: 1040px; }
+.company h1, .company h2, .company h3 { font-family: var(--sans); font-weight: 600; }
+.company-head { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 48px 0 24px; }
+.company-head img { width: 44px; height: 64px; margin-bottom: 14px; filter: drop-shadow(0 0 14px rgba(255, 196, 110, 0.45)); }
+.company-head h1 { font-size: 3rem; letter-spacing: 0.04em; }
+.company section > h2 { margin-top: 40px; }
+.game-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.game-card { display: flex; flex-direction: column; background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.game-card-art img { width: 100%; aspect-ratio: 1200 / 630; object-fit: cover; transition: transform 0.2s ease; }
+.game-card-art { display: block; overflow: hidden; }
+.game-card-art:hover img { transform: scale(1.02); }
+.game-card-body { display: flex; flex-direction: column; flex: 1; padding: 18px 22px 22px; }
+.game-card-body .eyebrow { margin-bottom: 6px; }
+.company .game-card h3 { font-family: var(--display); font-weight: 400; font-size: 1.4rem; margin: 0 0 10px; }
+.game-card h3 a { color: var(--text); text-decoration: none; }
+.game-card h3 a:hover { color: var(--accent); }
+.game-card-body .small { margin: 0; }
+.game-card .stores { margin-top: auto; padding-top: 18px; gap: 8px; }
+.game-card .button { padding: 8px 14px; font-size: 0.95rem; }
+.press-links { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
+.press-links a { display: flex; flex-direction: column; color: var(--text); text-decoration: none; }
+.press-links a:hover { border-color: var(--accent); }
+.press-links span { color: var(--muted); font-size: 0.95rem; }
+.hero-plain { padding-top: 56px; }
+
+@media (max-width: 760px) {
+  .game-grid, .press-links { grid-template-columns: 1fr; }
+}
 @media (max-width: 640px) {
   body { font-size: 17px; }
   .topbar { flex-direction: column; align-items: flex-start; gap: 6px; }
@@ -117,8 +159,9 @@ section { scroll-margin-top: 16px; }
   h2 { font-size: 1.4rem; }
   .glance, .downloads, .media-pair, .two-col { grid-template-columns: 1fr; }
   .page-hero { padding: 110px 18px 18px; }
+  .page-hero.hero-plain { padding-top: 40px; }
   .shots { grid-template-columns: 1fr 1fr; }
   dl, .item dl { grid-template-columns: 1fr; gap: 2px; }
   dd { margin-bottom: 10px; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .shots a, .button { transition: none; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .shots a, .button, .game-card-art img { transition: none; } }

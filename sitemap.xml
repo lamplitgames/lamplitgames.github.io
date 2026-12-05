@@ -2,7 +2,26 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://lamplitgames.github.io/</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://lamplitgames.github.io/games/sold-for-parts/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <image:image><image:loc>https://lamplitgames.github.io/games/sold-for-parts/presskit/keyart-2560.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lamplitgames.github.io/games/sold-for-parts/presskit/screenshot-01_shop.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lamplitgames.github.io/games/sold-for-parts/presskit/screenshot-02_arena_crit.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lamplitgames.github.io/games/sold-for-parts/presskit/screenshot-03_crate_reveal.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lamplitgames.github.io/games/sold-for-parts/presskit/screenshot-04_counter.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lamplitgames.github.io/games/sold-for-parts/presskit/screenshot-05_vandal_strike.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lamplitgames.github.io/games/sold-for-parts/presskit/screenshot-06_bench.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lamplitgames.github.io/games/sold-for-parts/presskit/screenshot-07_gasket.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lamplitgames.github.io/games/sold-for-parts/presskit/screenshot-08_upgrades.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lamplitgames.github.io/games/sold-for-parts/presskit/screenshot-09_layout.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lamplitgames.github.io/games/sold-for-parts/presskit/screenshot-10_arena_night.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://lamplitgames.github.io/games/the-returns-desk/</loc>
+    <lastmod>2026-11-23</lastmod>
     <image:image><image:loc>https://lamplitgames.github.io/img/keyart.jpg</image:loc></image:image>
     <image:image><image:loc>https://lamplitgames.github.io/presskit/screenshot-01_returns_desk.jpg</image:loc></image:image>
     <image:image><image:loc>https://lamplitgames.github.io/presskit/screenshot-02_shelving_with_basket.jpg</image:loc></image:image>
@@ -14,10 +33,10 @@
   </url>
   <url>
     <loc>https://lamplitgames.github.io/support.html</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-11-23</lastmod>
   </url>
   <url>
     <loc>https://lamplitgames.github.io/privacy.html</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-10-29</lastmod>
   </url>
 </urlset>

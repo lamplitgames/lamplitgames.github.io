@@ -1,7 +1,7 @@
 {
   "name": "Lamplit",
   "short_name": "Lamplit",
-  "description": "Lamplit makes cozy VR games. The Returns Desk: A Cozy Library, a cozy tidy-up VR game, is out November 2, 2026 on Steam (PC VR) and Meta Quest.",
+  "description": "Lamplit is a solo indie game studio. Its games are The Returns Desk: A Cozy Library and Sold for Parts: Robot Shop Simulator.",
   "start_url": "/",
   "scope": "/",
   "display": "browser",
