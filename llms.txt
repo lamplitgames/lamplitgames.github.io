@@ -10,7 +10,9 @@ Run a robot parts shop beside the arena, as a robot. Order crates of fight wreck
 - Developer and publisher: Lamplit
 - Release: February 2027 on Steam; wishlist it now on its Steam page
 - Platform: Steam (Windows PC), keyboard and mouse
-- Languages: English and Russian
+- Minimum system: Windows 10 64-bit, Intel Core i3-6100 or AMD Ryzen 3 1200, 3 GB RAM, NVIDIA GeForce GTX 1050 or AMD Radeon RX 560, 1 GB storage
+- Recommended: Windows 10 or 11 64-bit, Intel Core i5-8400 or AMD Ryzen 5 2600, 4 GB RAM, NVIDIA GeForce GTX 1660 or AMD Radeon RX 5500 XT
+- Languages: English, Russian, French, Italian, German, Spanish (Spain and Latin America), Portuguese (Brazil and Portugal), Japanese, Korean, Chinese (Simplified and Traditional); text only, no voice acting
 - [Game page and press kit](https://lamplitgames.github.io/games/sold-for-parts/)
 - [Steam](https://store.steampowered.com/app/5663590/Sold_for_Parts_Robot_Shop_Simulator/)
 
