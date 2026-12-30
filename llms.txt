@@ -1,6 +1,6 @@
 # Lamplit
 
-> Lamplit is a solo indie game studio based in Azerbaijan. Its games are The Returns Desk: A Cozy Library, a cozy tidy-up game for VR, out now, and Sold for Parts: Robot Shop Simulator, a flat-screen shop simulator for PC, coming to Steam in February 2027.
+> Lamplit is a solo indie game studio. Its games are The Returns Desk: A Cozy Library, a cozy tidy-up game for VR, out now, and Sold for Parts: Robot Shop Simulator, a flat-screen shop simulator for PC, coming to Steam in February 2027.
 
 ## Sold for Parts: Robot Shop Simulator
 
