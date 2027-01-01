@@ -11,7 +11,7 @@ Start with a few crates on pit row. Earn the trust of the manufacturers and upgr
 - Category: robot shop simulator, single player
 - Developer and publisher: Lamplit
 - Release: February 2027 on Steam; wishlist it now on its Steam page
-- Playtest: a free Steam Playtest of the first shop is open on Windows and Linux; players request access on the game's Steam page
+- Playtest: a free Steam Playtest of the first shop is open to everyone on Windows and Linux; players press "Join the Playtest" on the game's Steam page
 - Platforms: Steam (Windows and Linux), controller or keyboard and mouse
 - Minimum system: Windows 10 64-bit or Ubuntu 26.04 LTS 64-bit, Intel Core i3-6100 or AMD Ryzen 3 1200, 4 GB RAM, NVIDIA GeForce GTX 1050 or AMD Radeon RX 560, 1 GB storage
 - Recommended: Windows 10 or 11 64-bit or Ubuntu 26.04 LTS 64-bit, Intel Core i5-8400 or AMD Ryzen 5 2600, 8 GB RAM, NVIDIA GeForce GTX 1660 or AMD Radeon RX 5500 XT
